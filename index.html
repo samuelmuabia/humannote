@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>This Isn’t a Love Letter. It’s a Human One.</title>
+  <meta name="description" content="A playful, warm, respectful personal note — soft honesty with a smile." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Friendly, human fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Ambient background layers -->
+  <div class="bg" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="grain"></div>
+  </div>
+
+  <header class="nav">
+    <div class="wrap nav-inner glass">
+      <div class="brand">
+        <span class="spark" aria-hidden="true">✦</span>
+        <span class="brand-text">A Human Note</span>
+      </div>
+
+      <nav class="links" aria-label="Page navigation">
+        <a href="#story">Story</a>
+        <a href="#misunderstanding">Meaning</a>
+        <a href="#responsibility">Responsibility</a>
+        <a href="#closure">Closure</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="pill ghost" id="toggleMode" type="button" aria-label="Toggle mood">
+          Mood: <span id="moodLabel">Cinematic</span>
+        </button>
+        <a class="pill" href="#note">Read</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- HERO -->
+    <section class="hero glass reveal" id="top">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">
+            Not an argument. Not a debate. Just… a page with manners.
+          </p>
+
+          <h1>
+            This isn’t a love letter.
+            <span class="soft">It’s a human one.</span>
+          </h1>
+
+          <p class="sub">
+            A soft, honest note — with calm confidence, a little warmth,
+            and exactly zero guilt-trips (I checked).
+          </p>
+
+          <div class="cta">
+            <a class="btn" href="#note">
+              Read the note <span aria-hidden="true">→</span>
+            </a>
+            <button class="btn ghost" type="button" id="confettiBtn">
+              Tiny celebration <span aria-hidden="true">✨</span>
+            </button>
+          </div>
+
+          <div class="meta">
+            <span class="meta-item" id="readingTime"></span>
+            <span class="dot" aria-hidden="true">•</span>
+            <span class="meta-item">Safe. Respectful. One page.</span>
+          </div>
+        </div>
+
+        <!-- Playful glass card -->
+        <aside class="hero-card glass">
+          <div class="card-top">
+            <div class="chip">Quick summary</div>
+            <button class="icon-btn" id="copyLinkBtn" type="button" aria-label="Copy page link">
+              ⧉
+            </button>
+          </div>
+
+          <ul class="bullets">
+            <li><strong>What this is:</strong> clarity, humanity, growth.</li>
+            <li><strong>What this isn’t:</strong> persuasion or pressure.</li>
+            <li><strong>Vibe:</strong> soft honesty with a smile.</li>
+          </ul>
+
+          <div class="hover-reveal">
+            <div class="hr-head">
+              <span class="tiny">Hover for a tiny truth</span>
+              <span class="tiny muted">(yes, this is a feature)</span>
+            </div>
+            <div class="hr-body">
+              People can return money.
+              <br />
+              But time, care, and effort are not receipts.
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- NOTE -->
+    <section class="section glass reveal" id="note">
+      <header class="section-head">
+        <h2>The note</h2>
+        <p class="section-sub">
+          Written like a person. Read like a person. (No courtroom energy.)
+        </p>
+      </header>
+
+      <article class="note">
+        <p class="lead">
+          If you read nothing else, read this:
+          <strong>I never wanted to hurt you.</strong>
+        </p>
+
+        <p>
+          I’m not here to argue, blame, or keep the story running forever.
+          I’m here to leave my truth gently — like returning a borrowed book
+          with a bookmark still inside.
+        </p>
+
+        <p>
+          Whatever I did — time, effort, support — came from care and genuine feelings.
+          Not from entitlement. Not from “you owe me something.”
+          <span class="wink">Money can be returned; care isn’t a transaction.</span>
+        </p>
+
+        <p>
+          Here’s the part I own clearly:
+          I used a word in anger that landed like a label.
+          That was wrong. I’m sincerely sorry.
+        </p>
+
+        <div class="what-meant">
+          <div class="wm-col">
+            <h3>What I meant</h3>
+            <p>
+              “This situation wasn’t healthy.”
+              If someone is in a relationship, keeping me emotionally close
+              can create confusion — and that’s why I kept trying to step away.
+            </p>
+          </div>
+          <div class="wm-col">
+            <h3>How it landed</h3>
+            <p>
+              Like I was accusing you as a person.
+              That wasn’t my intention, and I’m sorry for the pain that caused.
+            </p>
+          </div>
+        </div>
+
+        <p>
+          Please don’t carry the word <em>“cheater”</em> on yourself because of me.
+          That was never what I wanted to place on your life.
+          You are not that.
+        </p>
+
+        <p>
+          I also understand something important now:
+          even good intentions can feel heavy if the timing is wrong.
+          So this is where I step back — softly, firmly — with respect.
+        </p>
+
+        <p class="sign">
+          — <span id="yourName">Batman</span>
+        </p>
+      </article>
+
+      <div class="actions">
+        <button class="pill" id="copyNoteBtn" type="button">Copy note text</button>
+        <button class="pill ghost" id="lockBtn" type="button">
+          Hide sensitive parts
+        </button>
+      </div>
+
+      <p class="hint">
+        Gentle reminder: calm is the rarest flex.
+      </p>
+    </section>
+
+    <!-- STORY -->
+    <section class="section glass reveal" id="story">
+      <header class="section-head">
+        <h2>The story (short & kind)</h2>
+        <p class="section-sub">
+          A timeline that doesn’t dramatize things — it just respects them.
+        </p>
+      </header>
+
+      <ol class="timeline">
+        <li>
+          <span class="t">We connected</span>
+          <span class="d">and the bond felt natural — humor, goals, conversations that flowed.</span>
+        </li>
+        <li>
+          <span class="t">I cared</span>
+          <span class="d">and tried to help where I could, because I wanted you okay.</span>
+        </li>
+        <li>
+          <span class="t">I reacted badly</span>
+          <span class="d">and used a word that hurt — I regret that, fully.</span>
+        </li>
+        <li>
+          <span class="t">I choose closure</span>
+          <span class="d">not to punish anyone, but to protect peace.</span>
+        </li>
+      </ol>
+    </section>
+
+    <!-- MISUNDERSTANDING -->
+    <section class="section glass reveal" id="misunderstanding">
+      <header class="section-head">
+        <h2>Misunderstanding, gently</h2>
+        <p class="section-sub">
+          No blame — just the clean version of “what I meant vs how it landed.”
+        </p>
+      </header>
+
+      <div class="cards">
+        <div class="mini glass">
+          <h3>What I was trying to say</h3>
+          <p>
+            “This dynamic isn’t fair to either of us.”
+            Boundaries matter — especially when feelings exist.
+          </p>
+        </div>
+
+        <div class="mini glass">
+          <h3>What it sounded like</h3>
+          <p>
+            Like an accusation.
+            Which is why it hurt, and why I’m apologizing without conditions.
+          </p>
+        </div>
+
+        <div class="mini glass">
+          <h3>The quiet truth</h3>
+          <p>
+            You can refund money.
+            You can’t refund time, concern, effort — and those were real.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESPONSIBILITY -->
+    <section class="section glass reveal" id="responsibility">
+      <header class="section-head">
+        <h2>Responsibility (no self-shaming)</h2>
+        <p class="section-sub">
+          Clear ownership, calm tone — growth without theatrics.
+        </p>
+      </header>
+
+      <div class="split">
+        <div class="col glass inset">
+          <h3>I take responsibility for</h3>
+          <ul class="list">
+            <li>Using a hurtful word in anger.</li>
+            <li>Letting pain speak louder than care.</li>
+            <li>Staying too long in a situation that was confusing.</li>
+          </ul>
+        </div>
+
+        <div class="col glass inset">
+          <h3>I’m not trying to do</h3>
+          <ul class="list">
+            <li>Win the narrative.</li>
+            <li>Force a reply.</li>
+            <li>Turn care into a debt.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLOSURE -->
+    <section class="section glass reveal" id="closure">
+      <header class="section-head">
+        <h2>Boundaries & closure</h2>
+        <p class="section-sub">
+          Soft, firm, respectful. Like closing a door quietly — not slamming it.
+        </p>
+      </header>
+
+      <div class="closure-box glass inset">
+        <p>
+          <strong>This is where I step back.</strong>
+          Not as a punishment, not as a performance — just a boundary.
+        </p>
+        <p class="muted">
+          No more messages. No more explaining. No more loops.
+          Peace deserves consistency.
+        </p>
+
+        <div class="closure-actions">
+          <a class="btn ghost" href="#top">Back to top</a>
+          <button class="btn" id="downloadBtn" type="button">Download as text</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENDING NOTE -->
+    <section class="section glass reveal" id="ending">
+      <header class="section-head">
+        <h2>Ending note</h2>
+        <p class="section-sub">
+          Warm goodbye, no pressure. Just respect.
+        </p>
+      </header>
+
+      <div class="ending glass inset">
+        <p>
+          I hope you feel safe, respected, and unpushed reading this.
+          If you never think about it again, that’s okay.
+          If you do — I hope it’s with calm.
+        </p>
+        <p class="muted">
+          Take care of yourself. That’s the whole point.
+        </p>
+        <p class="tiny">
+          (And yes, this page ends here. Like a well-written scene cut.)
+        </p>
+      </div>
+
+      <footer class="footer">
+        <span>© <span id="year"></span> <span id="footerName">Batman</span></span>
+        <span class="dot" aria-hidden="true">•</span>
+        <button class="linkish" id="scrollToNote" type="button">Re-read the note</button>
+      </footer>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
